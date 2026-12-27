@@ -41,16 +41,6 @@ The workflow builds the Rust engine with the Android NDK, then the APK.
 
 Every push to `main` builds an APK and publishes it as a new release.
 
-To let new versions install over old ones, add your own signing key in **Settings → Secrets and variables → Actions**:
-
-| Secret | Value |
-|---|---|
-| `KEYSTORE_BASE64` | output of `base64 -w0 release.jks` |
-| `KEYSTORE_PASSWORD` | keystore password |
-| `KEY_ALIAS` | key alias |
-| `KEY_PASSWORD` | key password |
-
-Create a key once with `keytool -genkeypair -v -keystore release.jks -alias key -keyalg RSA -keysize 2048 -validity 10000` and keep it safe.
 
 ## 👤 Author
 
